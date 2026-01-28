@@ -1,5 +1,0 @@
-1. This is a test file
-2. Java
-3. Python
-4. C
-5. C++
